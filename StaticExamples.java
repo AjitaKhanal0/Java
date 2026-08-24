@@ -1,12 +1,16 @@
 public class StaticExamples{
     static String name = "Ram";
     static int age = 88;
-    static address="Buwal";
+    static  String address="Buwal";
+
+    public static void display(){
+      System.out.println(age);
+    }
     public static void main(String[] args){
 
 
       System.out.println(name);
-      System.out.println(age);
+      display();
       System.out.println(address);
 
 
